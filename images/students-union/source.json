@@ -1,0 +1,43 @@
+{
+  "source": "UX200 Deliverable 3 Final.pdf",
+  "date": "2026-03-30",
+  "provenance": "Original baseline and prototype screenshots embedded in the supplied team presentation. Native screenshot proportions retained. Cover crops are presentation framing only; no interfaces generated or reconstructed.",
+  "assets": {
+    "baseline": {
+      "file": "page-03-image-00.jpg",
+      "page": 3
+    },
+    "homepage": {
+      "file": "page-06-image-00.jpg",
+      "page": 6
+    },
+    "service-hub": {
+      "file": "page-07-image-00.jpg",
+      "page": 7
+    },
+    "food-bank": {
+      "file": "page-08-image-00.jpg",
+      "page": 8
+    },
+    "home-cover": {
+      "file": "page-06-image-00.jpg",
+      "page": 6,
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 920
+      }
+    },
+    "service-summary": {
+      "file": "page-08-image-00.jpg",
+      "page": 8,
+      "crop": {
+        "left": 90,
+        "top": 135,
+        "width": 1110,
+        "height": 607
+      }
+    }
+  }
+}

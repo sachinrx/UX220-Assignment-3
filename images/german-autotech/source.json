@@ -1,0 +1,114 @@
+{
+  "source": "German AutoTech Brand Strategy Presentation.pdf",
+  "provenance": "Original project presentation supplied by Sachin. Extracted embedded artwork, cropped to remove slide labels and page numbers. No new product screens or campaign artwork generated.",
+  "assets": {
+    "wordmark": {
+      "slide": 4,
+      "cropAt1500px": [
+        455,
+        303,
+        510,
+        85
+      ]
+    },
+    "typography": {
+      "slide": 6,
+      "cropAt1500px": [
+        775,
+        399,
+        652,
+        312
+      ]
+    },
+    "home-cover": {
+      "slide": 9,
+      "cropAt1500px": [
+        705,
+        30,
+        767,
+        472
+      ]
+    },
+    "homepage": {
+      "slide": 9,
+      "cropAt1500px": [
+        705,
+        30,
+        767,
+        753
+      ]
+    },
+    "services": {
+      "slide": 10,
+      "cropAt1500px": [
+        572,
+        30,
+        900,
+        753
+      ]
+    },
+    "resources": {
+      "slide": 11,
+      "cropAt1500px": [
+        572,
+        30,
+        900,
+        753
+      ]
+    },
+    "booking": {
+      "slide": 12,
+      "cropAt1500px": [
+        705,
+        30,
+        767,
+        732
+      ]
+    },
+    "detailing": {
+      "slide": 13,
+      "cropAt1500px": [
+        902,
+        58,
+        279,
+        730
+      ]
+    },
+    "campaign-awareness": {
+      "slide": 14,
+      "cropAt1500px": [
+        76,
+        242,
+        323,
+        526
+      ]
+    },
+    "campaign-alternative": {
+      "slide": 14,
+      "cropAt1500px": [
+        419,
+        242,
+        322,
+        526
+      ]
+    },
+    "campaign-service": {
+      "slide": 14,
+      "cropAt1500px": [
+        761,
+        242,
+        322,
+        526
+      ]
+    },
+    "campaign-specialist": {
+      "slide": 14,
+      "cropAt1500px": [
+        1104,
+        242,
+        321,
+        526
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "license": "Unsplash License",
+  "licenseUrl": "https://unsplash.com/license",
+  "assets": [
+    {
+      "slot": "hero",
+      "file": "toronto-hero.jpg",
+      "dimensions": "2000x1300",
+      "photographer": "Mvrkle (Jordan Markle)",
+      "source": "https://unsplash.com/photos/a-view-of-a-city-at-night-from-the-top-of-a-building-ohN1sZdbYaA",
+      "download": "https://images.unsplash.com/photo-1698957921407-bf292bcacf5e?auto=format&fit=crop&w=2000&h=1300&q=85",
+      "description": "Toronto skyline at blue hour/night, complete CN Tower, luminous curved highway. Visually verified."
+    },
+    {
+      "slot": "footer",
+      "file": "mountain-road.jpg",
+      "dimensions": "2000x1000",
+      "photographer": "Artem Zhukov",
+      "source": "https://unsplash.com/photos/gray-asphalt-road-between-green-grass-covered-mountains-under-white-cloudy-sky-during-daytime-7DFl4yFBl_U",
+      "download": "https://images.unsplash.com/photo-1605553424778-348493701191?auto=format&fit=crop&w=2000&h=1000&q=85",
+      "description": "Moody Transfagarasan mountain pass with winding road and low clouds. Visually verified."
+    },
+    {
+      "slot": "workspace",
+      "file": "workspace.jpg",
+      "dimensions": "1800x1200",
+      "photographer": "Cristine Enero",
+      "source": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-kWVbLBxvlVw",
+      "download": "https://images.unsplash.com/photo-1671104695361-8b16c458b552?auto=format&fit=crop&w=1800&h=1200&q=85",
+      "description": "Warm lamp-lit desk with laptop and stationery, no people. Visually verified."
+    },
+    {
+      "slot": "optional-car-detail",
+      "file": "porsche-detail.jpg",
+      "dimensions": "1600x1000",
+      "photographer": "Dieter K",
+      "source": "https://unsplash.com/photos/a-close-up-of-a-cars-headlight-on-a-rainy-day-sMp1McMv_ZE",
+      "download": "https://images.unsplash.com/photo-1713602938694-c6078d23c75f?auto=format&fit=crop&w=1600&h=1000&q=85",
+      "description": "Black Porsche headlight and wet bodywork in monochrome. Visually verified."
+    }
+  ]
+}

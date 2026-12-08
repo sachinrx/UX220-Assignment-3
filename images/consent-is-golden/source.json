@@ -1,0 +1,82 @@
+{
+  "sources": {
+    "inspiration": "TeamSynergy_GBVSV_Inspiration_presentation.pdf",
+    "ideation": "TeamSynergy_GBVSV_Ideation_presentation (1).pdf",
+    "implementation": "TeamSynergy_GBVSV_Implementation_presentation (1).pdf"
+  },
+  "provenance": "Original research, process, and prototype artwork supplied by Sachin. The purple-and-gold logo is cropped from the redesigned homepage; the loading-state screenshot is not treated as a finished logo. Full prototype screens retain native proportions. Cover cropping is presentation framing only.",
+  "assets": {
+    "logo": {
+      "stage": "implementation",
+      "file": "page-11-image-01.png",
+      "page": 11,
+      "crop": {
+        "left": 250,
+        "top": 850,
+        "width": 390,
+        "height": 190
+      }
+    },
+    "homepage": {
+      "stage": "implementation",
+      "file": "page-19-image-06.png",
+      "page": 19
+    },
+    "hub": {
+      "stage": "implementation",
+      "file": "page-12-image-05.png",
+      "page": 12
+    },
+    "intro": {
+      "stage": "implementation",
+      "file": "page-12-image-01.jpg",
+      "page": 12
+    },
+    "principles-cover": {
+      "stage": "implementation",
+      "file": "page-12-image-02.jpg",
+      "page": 12,
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 2048,
+        "height": 1250
+      }
+    },
+    "principles": {
+      "stage": "implementation",
+      "file": "page-12-image-02.jpg",
+      "page": 12
+    },
+    "question": {
+      "stage": "implementation",
+      "file": "page-12-image-03.jpg",
+      "page": 12
+    },
+    "completion": {
+      "stage": "implementation",
+      "file": "page-12-image-04.jpg",
+      "page": 12
+    },
+    "notes": {
+      "stage": "implementation",
+      "file": "page-13-image-02.jpg",
+      "page": 13
+    },
+    "survey": {
+      "stage": "implementation",
+      "file": "page-05-image-01.jpg",
+      "page": 5
+    },
+    "journey": {
+      "stage": "inspiration",
+      "file": "page-09-image-00.jpg",
+      "page": 9
+    },
+    "sketches": {
+      "stage": "ideation",
+      "file": "page-04-image-00.jpg",
+      "page": 4
+    }
+  }
+}

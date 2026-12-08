@@ -1,0 +1,19 @@
+{
+  "name": "sachin-portfolio-assignment-3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "tailwindcss -i styles/tailwind.css -o assets/tailwind.css --minify",
+    "check": "node scripts/check.mjs",
+    "audit": "node scripts/audit.mjs",
+    "test:interaction": "node scripts/ui-check.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@playwright/test": "^1.58.0",
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

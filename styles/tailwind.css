@@ -1,0 +1,24 @@
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css";
+@source "../*.html";
+@source "../work/**/*.html";
+@source "../about/*.html";
+@source "../resume/*.html";
+@source "../contact/*.html";
+@source "../playground/*.html";
+
+@theme {
+  --font-sans: "Manrope", Arial, sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --color-page: #f2f2f2;
+  --color-ink: #202020;
+  --color-forest: #14251f;
+  --color-cream: #f3f0e8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page: #101010;
+    --color-ink: #f2f2f2;
+  }
+}

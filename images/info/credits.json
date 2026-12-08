@@ -1,0 +1,41 @@
+{
+  "type": "Photographs",
+  "use": "Images selected to illustrate interests and practice. The uploaded BMW photograph was supplied for this portfolio; the other photographs are credited to their photographers and are not project evidence.",
+  "images": [
+    {
+      "file": "design-desk",
+      "alt": "A lamp lighting a sketchbook, pencil, ruler, and eraser on a wooden desk.",
+      "caption": "Sketching & making",
+      "photographer": "Calvin Wise",
+      "source": "https://unsplash.com/photos/desk-with-lamp-sketchbook-pencils-and-eraser-6hVS5dXige8",
+      "download": "https://images.unsplash.com/photo-1771366629879-8b3128ee62ca?auto=format&fit=crop&w=1600&q=90",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "file": "bmw-night",
+      "source": "User-provided upload: bmW pORTFOLIO.jpg",
+      "photographer": "Not supplied",
+      "license": "User-provided for use in the portfolio; no public-domain or third-party licence claim is made.",
+      "description": "Grey BMW rear at night on wet pavement. Original photograph preserved; only responsive image sizes and compression applied."
+    },
+    {
+      "file": "frontend-night",
+      "photographer": "Vishnu Kalanad",
+      "source": "https://unsplash.com/photos/computer-screen-displaying-colorful-code-evzHeMgbKOg",
+      "download": "https://images.unsplash.com/photo-1760670399462-f5e479452c27?auto=format&fit=crop&w=1600&q=90",
+      "alt": "Colourful code on a dark laptop screen, with the keyboard falling softly out of focus.",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    },
+    {
+      "file": "toronto-rain",
+      "photographer": "Ajaykumar Kannan",
+      "source": "https://unsplash.com/photos/a-city-street-filled-with-lots-of-traffic-at-night-B6pv78qsA7A",
+      "download": "https://images.unsplash.com/photo-1682750430965-e4efa5f09ac3?auto=format&fit=crop&w=1600&q=90",
+      "alt": "Red Toronto streetcars and traffic lights reflecting across a rain-soaked Spadina Avenue at night.",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license"
+    }
+  ]
+}

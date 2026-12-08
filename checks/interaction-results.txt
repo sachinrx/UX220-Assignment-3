@@ -1,0 +1,12 @@
+PASS Keyboard skip link reaches main content; focus is visible.
+PASS Work and Info remain visible on mobile, in keyboard order, with visible focus; résumé and LinkedIn are easy to reach.
+PASS The three real projects have linked case studies, readable copy above full-width imagery, and visible touch colour layers.
+PASS Desktop project copy stays above its image; hover and keyboard focus reveal the same colour treatment.
+PASS General inquiries hide budget fields and create an explicit, reviewable email draft without sending.
+PASS Project fields return correctly; a message containing only spaces is rejected.
+PASS Playground filters, switch, type scale, contrast calculation and mobile navigation work.
+PASS All nine pages fit at 320px and 768px without horizontal scrolling.
+PASS All nine pages fit at 320px with 200% text in both themes; the Info header stays clear of its introduction.
+PASS System theme changes apply immediately; reduced motion stops entrance animations and touch effects stay usable.
+PASS All routes and responsive images load under a repository prefix; resume PDF returns correctly.
+PASS No JavaScript runtime errors during the interaction checks.
